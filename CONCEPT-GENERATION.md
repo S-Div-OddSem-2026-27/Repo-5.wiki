@@ -17,7 +17,7 @@
 <img width="883" height="1517" alt="image" src="https://github.com/user-attachments/assets/98b3a8eb-021e-4ccf-b537-30aa36168de1" />
 
 ### CONCEPT 3
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/206168c2-7146-4754-93c8-d7c54150e3ec" />
+<img width="1080" height="1523" alt="image" src="https://github.com/user-attachments/assets/666ad357-f030-413e-9d6d-b51382c7fb1e" />
 
 ### CONCEPT 4
 <img width="1280" height="1080" alt="image" src="https://github.com/user-attachments/assets/6c6164cc-9162-4054-ab14-d96a178c8592" />
