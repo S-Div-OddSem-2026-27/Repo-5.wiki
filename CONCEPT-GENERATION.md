@@ -4,10 +4,7 @@
 ## MORPHOLOGICAL CHART
 <img width="1880" height="840" alt="Screenshot 2026-10-07 200459" src="https://github.com/user-attachments/assets/3f03c934-f105-4763-a961-6288678e520e" />
 
-## CONCEPTS
-<img width="1880" height="840" alt="Screenshot 2026-10-07 200459" src="https://github.com/user-attachments/assets/f34bac89-6161-4a84-a93d-7bd8662ca328" />
-
-## 
+## CONCEPTS 
 <img width="1508" height="171" alt="Screenshot 2026-10-05 100334" src="https://github.com/user-attachments/assets/ea29a207-6ed8-4875-a792-cd409f83ff35" />
 
 ## FUNCTION TREE
