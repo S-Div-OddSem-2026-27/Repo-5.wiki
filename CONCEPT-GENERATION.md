@@ -1,10 +1,13 @@
 ## FUNCTIONAL ANALYSIS
-<img width="865" height="617" alt="Screenshot 2026-10-04 205050" src="https://github.com/user-attachments/assets/88aebc66-45ad-4b2c-913e-1f5804f6858a" />
+<img width="866" height="632" alt="image" src="https://github.com/user-attachments/assets/38985e8c-530f-4cf4-b8e2-a96c56136e38" />
 
 ## MORPHOLOGICAL CHART
-<img width="1527" height="635" alt="Screenshot 2026-10-05 100316" src="https://github.com/user-attachments/assets/34a2c9e5-5d2e-4701-9f43-833e7c9b87ac" />
+<img width="1880" height="840" alt="Screenshot 2026-10-07 200459" src="https://github.com/user-attachments/assets/3f03c934-f105-4763-a961-6288678e520e" />
 
 ## CONCEPTS
+<img width="1880" height="840" alt="Screenshot 2026-10-07 200459" src="https://github.com/user-attachments/assets/f34bac89-6161-4a84-a93d-7bd8662ca328" />
+
+## 
 <img width="1508" height="171" alt="Screenshot 2026-10-05 100334" src="https://github.com/user-attachments/assets/ea29a207-6ed8-4875-a792-cd409f83ff35" />
 
 ## FUNCTION TREE
