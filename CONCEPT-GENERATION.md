@@ -5,7 +5,7 @@
 <img width="1880" height="840" alt="Screenshot 2026-10-07 200459" src="https://github.com/user-attachments/assets/3f03c934-f105-4763-a961-6288678e520e" />
 
 ## CONCEPTS 
-<img width="1508" height="171" alt="Screenshot 2026-10-05 100334" src="https://github.com/user-attachments/assets/ea29a207-6ed8-4875-a792-cd409f83ff35" />
+<img width="1906" height="235" alt="Screenshot 2026-10-07 200741" src="https://github.com/user-attachments/assets/00826e06-a07b-445e-a503-8f403365e290" />
 
 ## FUNCTION TREE
 <img width="1080" height="684" alt="image" src="https://github.com/user-attachments/assets/929631ed-2fb8-47eb-a0b8-a5812b4573cf" />
